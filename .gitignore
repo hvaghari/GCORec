@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+*.npy
+*.npz
+
+*.h5
+*.keras
+*.ckpt
+*.pth
+
+Thumbs.db
+.DS_Store
